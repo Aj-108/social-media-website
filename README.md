@@ -59,5 +59,6 @@ but sends nothing.**
 
 ## Deploy
 
-Static output in `dist/`. SPA rewrites are already set up for Vercel (`vercel.json`) and Netlify
-(`public/_redirects`).
+Static output in `dist/`. SPA rewrites are set up for Vercel (`vercel.json`) and Cloudflare (`wrangler.jsonc`).
+On Netlify, add `public/_redirects` containing `/*  /index.html  200`.
+`VITE_*` variables are baked in at build time, so set them as build variables on your host.

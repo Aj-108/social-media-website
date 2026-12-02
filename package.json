@@ -11,7 +11,9 @@
     "test": "playwright test",
     "test:visual": "playwright test tests/visual.spec.ts",
     "format": "prettier --write src tests",
-    "deploy": "npm run build && wrangler deploy"
+    "deploy": "npm run build && wrangler deploy",
+    "test:ci": "playwright test tests/interactions.spec.ts",
+    "format:check": "prettier --check src tests"
   },
   "dependencies": {
     "clsx": "^2.1.1",

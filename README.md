@@ -62,3 +62,10 @@ but sends nothing.**
 Static output in `dist/`. SPA rewrites are set up for Vercel (`vercel.json`) and Cloudflare (`wrangler.jsonc`).
 On Netlify, add `public/_redirects` containing `/*  /index.html  200`.
 `VITE_*` variables are baked in at build time, so set them as build variables on your host.
+
+## CI/CD
+
+`.github/workflows/ci-cd.yml` runs on GitHub Actions: pull requests get checks only; pushes to `main`
+get checks and then a Cloudflare deploy. The deploy step needs the repo secrets `CLOUDFLARE_API_TOKEN`
+and `CLOUDFLARE_ACCOUNT_ID`, and is skipped until they exist. Set the form endpoint as a repo
+**variable** named `VITE_FORM_ENDPOINT`.

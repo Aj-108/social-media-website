@@ -912,23 +912,8 @@ function TransparentMonthlyPackagesSection() {
                   professional reels
                 </li>
                 <li className="flex items-center gap-space-xs">
-                  <span className="material-symbols-outlined text-base text-secondary">check</span>8 posts
-                </li>
-                <li className="flex items-center gap-space-xs">
-                  <span className="material-symbols-outlined text-base text-secondary">check</span>
-                  12 stories
-                </li>
-                <li className="flex items-center gap-space-xs">
-                  <span className="material-symbols-outlined text-base text-secondary">check</span>2
-                  professional shoots per month
-                </li>
-                <li className="flex items-center gap-space-xs">
                   <span className="material-symbols-outlined text-base text-secondary">check</span>
                   Instagram management
-                </li>
-                <li className="flex items-center gap-space-xs">
-                  <span className="material-symbols-outlined text-base text-secondary">check</span>
-                  Content planning and captions
                 </li>
                 <li className="flex items-center gap-space-xs">
                   <span className="material-symbols-outlined text-base text-secondary">check</span>
@@ -963,35 +948,11 @@ function TransparentMonthlyPackagesSection() {
                 </li>
                 <li className="flex items-center gap-space-xs">
                   <span className="material-symbols-outlined text-base text-secondary">check</span>
-                  12 posts
-                </li>
-                <li className="flex items-center gap-space-xs">
-                  <span className="material-symbols-outlined text-base text-secondary">check</span>
-                  20 stories
-                </li>
-                <li className="flex items-center gap-space-xs">
-                  <span className="material-symbols-outlined text-base text-secondary">check</span>4 scheduled
-                  professional shoots
-                </li>
-                <li className="flex items-center gap-space-xs">
-                  <span className="material-symbols-outlined text-base text-secondary">check</span>
-                  Complete social media management
-                </li>
-                <li className="flex items-center gap-space-xs">
-                  <span className="material-symbols-outlined text-base text-secondary">check</span>
-                  Event and promotional flyers
-                </li>
-                <li className="flex items-center gap-space-xs">
-                  <span className="material-symbols-outlined text-base text-secondary">check</span>
                   Meta ads management
                 </li>
                 <li className="flex items-center gap-space-xs">
                   <span className="material-symbols-outlined text-base text-secondary">check</span>
                   Google Business Profile management
-                </li>
-                <li className="flex items-center gap-space-xs">
-                  <span className="material-symbols-outlined text-base text-secondary">check</span>
-                  Monthly growth strategy and reporting
                 </li>
               </ul>
             </div>
@@ -1017,47 +978,11 @@ function TransparentMonthlyPackagesSection() {
                 </li>
                 <li className="flex items-center gap-space-xs">
                   <span className="material-symbols-outlined text-base text-secondary">check</span>
-                  16 posts
-                </li>
-                <li className="flex items-center gap-space-xs">
-                  <span className="material-symbols-outlined text-base text-secondary">check</span>
-                  30 stories
-                </li>
-                <li className="flex items-center gap-space-xs">
-                  <span className="material-symbols-outlined text-base text-secondary">check</span>4 scheduled
-                  professional shoots
-                </li>
-                <li className="flex items-center gap-space-xs">
-                  <span className="material-symbols-outlined text-base text-secondary">check</span>
-                  Complete social media management
-                </li>
-                <li className="flex items-center gap-space-xs">
-                  <span className="material-symbols-outlined text-base text-secondary">check</span>
                   Paid advertising management
                 </li>
                 <li className="flex items-center gap-space-xs">
                   <span className="material-symbols-outlined text-base text-secondary">check</span>
-                  Event and promotional flyers
-                </li>
-                <li className="flex items-center gap-space-xs">
-                  <span className="material-symbols-outlined text-base text-secondary">check</span>
-                  WhatsApp and Instagram automation management
-                </li>
-                <li className="flex items-center gap-space-xs">
-                  <span className="material-symbols-outlined text-base text-secondary">check</span>
-                  QR menu maintenance
-                </li>
-                <li className="flex items-center gap-space-xs">
-                  <span className="material-symbols-outlined text-base text-secondary">check</span>
                   Website maintenance
-                </li>
-                <li className="flex items-center gap-space-xs">
-                  <span className="material-symbols-outlined text-base text-secondary">check</span>
-                  Google Business Profile management
-                </li>
-                <li className="flex items-center gap-space-xs">
-                  <span className="material-symbols-outlined text-base text-secondary">check</span>
-                  Detailed performance reporting
                 </li>
               </ul>
             </div>

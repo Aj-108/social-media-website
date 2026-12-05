@@ -44,8 +44,6 @@ export const router = createBrowserRouter([
       },
       { path: '/demos/qr-ordering', element: page(() => import('./pages/demos/qr-ordering')) },
       { path: '/demos/order-management', element: soon('Order Management Demo') },
-      { path: '/privacy-policy', element: soon('Privacy Policy') },
-      { path: '/terms-and-conditions', element: soon('Terms & Conditions') },
       {
         path: '*',
         element: (

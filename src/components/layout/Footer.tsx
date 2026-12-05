@@ -69,12 +69,6 @@ export default function Footer() {
         <div className="flex flex-col items-center justify-between gap-space-sm pt-space-lg font-body-sm text-body-sm text-on-surface-variant sm:flex-row">
           <div>© 2026 Grow With US. All rights reserved.</div>
           <div className="flex items-center gap-space-md">
-            <Link className="transition-colors hover:text-on-surface" to="/privacy-policy">
-              Privacy Policy
-            </Link>
-            <Link className="transition-colors hover:text-on-surface" to="/terms-and-conditions">
-              Terms & Conditions
-            </Link>
             <a
               aria-label="Instagram"
               className="inline-flex items-center transition-colors hover:text-on-surface"

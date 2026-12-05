@@ -24,6 +24,8 @@ export const router = createBrowserRouter([
       { path: '/services/paid-advertising', element: page(() => import('./pages/services/PaidAdvertising')) },
       { path: '/services/qr-ordering', element: page(() => import('./pages/services/QrOrdering')) },
       { path: '/services/automation', element: page(() => import('./pages/services/Automation')) },
+      // Same page, reached from the Demos menu so the header and footer stay in the Demos section.
+      { path: '/demos/automation', element: page(() => import('./pages/services/Automation')) },
       {
         path: '/services/website-development',
         element: page(() => import('./pages/services/WebsiteDevelopment')),

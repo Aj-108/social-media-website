@@ -37,7 +37,7 @@ test('every internal link resolves, no placeholder hrefs or remote images', asyn
       .evaluateAll((a) => a.map((x) => x.getAttribute('href')!));
     queue.push(...links.map((l) => l.split('#')[0]));
   }
-  expect(seen.size).toBe(16);
+  expect(seen.size).toBe(17);
 });
 
 test('desktop services menu opens on hover and navigates', async ({ page }) => {
@@ -276,4 +276,22 @@ test('each Explore Service button opens its own service page', async ({ page }) 
       .filter({ has: page.getByRole('heading', { name: title, level: 3 }) });
     await expect(card.getByRole('link', { name: /Explore Service/ })).toHaveAttribute('href', path);
   }
+});
+
+test('Automations Simulator from the Demos menu stays in the Demos section', async ({ page }) => {
+  await page.goto('/demos');
+  await page.locator('header').getByRole('link', { name: 'Demos', exact: true }).hover();
+  await page
+    .locator('header')
+    .getByRole('link', { name: /Automations Simulator/ })
+    .click();
+  await expect(page).toHaveURL(/\/demos\/automation#automation-demo$/);
+  await expect(page.locator('header').getByRole('link', { name: 'Demos', exact: true })).toHaveAttribute(
+    'aria-current',
+    'page',
+  );
+  await expect(
+    page.locator('header').getByRole('link', { name: 'Services', exact: true }),
+  ).not.toHaveAttribute('aria-current', 'page');
+  await expect(page.locator('#automation-demo')).toBeInViewport();
 });

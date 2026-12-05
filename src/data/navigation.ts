@@ -60,7 +60,7 @@ export const demos = [
     title: 'Automations Simulator',
     footerTitle: 'WhatsApp & Instagram Bot',
     blurb: 'WhatsApp & Instagram booking flows',
-    to: '/services/automation#automation-demo',
+    to: '/demos/automation#automation-demo',
   },
 ];
 

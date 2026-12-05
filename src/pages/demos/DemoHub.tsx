@@ -453,7 +453,7 @@ export default function DemoHub() {
               </div>
               <div className="flex flex-wrap items-center gap-space-sm pt-space-md">
                 <Link
-                  to="/services/automation#automation-demo"
+                  to="/demos/automation#automation-demo"
                   className="inline-flex items-center gap-2 rounded-full bg-secondary px-space-md py-space-xs font-label-lg text-label-lg text-on-secondary transition-all hover:bg-primary-container"
                 >
                   <span>Launch Automation Demo</span>

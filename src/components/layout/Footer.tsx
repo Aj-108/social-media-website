@@ -16,7 +16,7 @@ export default function Footer() {
     <footer className="relative w-full overflow-hidden bg-surface-container-low pb-space-lg pt-space-xl">
       <div className="relative z-10 mx-auto max-w-7xl px-margin">
         <div
-          className={`grid grid-cols-1 gap-space-lg pb-space-xl md:grid-cols-2 ${demoVariant ? 'lg:grid-cols-4' : 'lg:grid-cols-3'}`}
+          className={`grid grid-cols-1 gap-space-lg pb-space-xl md:grid-cols-2 ${demoVariant ? 'lg:grid-cols-4' : 'lg:grid-cols-[1fr_1.3fr_1fr]'}`}
         >
           <div className="space-y-space-sm">
             <div className="font-title-lg text-title-lg text-on-surface">

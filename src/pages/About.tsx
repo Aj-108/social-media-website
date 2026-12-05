@@ -359,8 +359,9 @@ function FounderNameSection() {
             <div className="lg:col-span-4">
               <div className="relative overflow-hidden rounded-xl bg-surface-container-high shadow-lg">
                 <img
-                  className="h-80 w-full object-cover lg:h-96"
-                  src="/images/about-us-3.jpg"
+                  className="h-80 w-full object-cover object-top lg:h-96"
+                  src="/images/founder.jpg"
+                  alt="Siddhant Singh, founder of Grow With US."
                   loading="lazy"
                 />
               </div>

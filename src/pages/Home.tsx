@@ -900,7 +900,7 @@ function TransparentMonthlyPackagesSection() {
         <div className="grid grid-cols-1 items-stretch gap-space-lg lg:grid-cols-3">
           <div className="flex flex-col justify-between gap-space-lg rounded-xl bg-surface-container p-space-lg">
             <div className="space-y-space-md">
-              <div className="font-label-sm text-label-sm uppercase text-on-surface-variant">STARTER</div>
+              <div className="font-label-sm text-label-sm uppercase text-on-surface-variant">FOUNDATION</div>
               <h3 className="font-headline-sm text-headline-sm text-on-surface">Digital Presence</h3>
               <div className="flex items-baseline gap-1">
                 <span className="font-headline-md text-headline-md text-on-surface">₹14,999</span>
@@ -908,16 +908,31 @@ function TransparentMonthlyPackagesSection() {
               </div>
               <ul className="space-y-space-xs pt-space-sm font-body-sm text-body-sm text-on-surface-variant">
                 <li className="flex items-center gap-space-xs">
-                  <span className="material-symbols-outlined text-base text-secondary">check</span>
-                  Social media management
+                  <span className="material-symbols-outlined text-base text-secondary">check</span>6
+                  professional reels
+                </li>
+                <li className="flex items-center gap-space-xs">
+                  <span className="material-symbols-outlined text-base text-secondary">check</span>8 posts
                 </li>
                 <li className="flex items-center gap-space-xs">
                   <span className="material-symbols-outlined text-base text-secondary">check</span>
-                  Monthly content shoot
+                  12 stories
+                </li>
+                <li className="flex items-center gap-space-xs">
+                  <span className="material-symbols-outlined text-base text-secondary">check</span>2
+                  professional shoots per month
                 </li>
                 <li className="flex items-center gap-space-xs">
                   <span className="material-symbols-outlined text-base text-secondary">check</span>
-                  Google Business Profile setup
+                  Instagram management
+                </li>
+                <li className="flex items-center gap-space-xs">
+                  <span className="material-symbols-outlined text-base text-secondary">check</span>
+                  Content planning and captions
+                </li>
+                <li className="flex items-center gap-space-xs">
+                  <span className="material-symbols-outlined text-base text-secondary">check</span>
+                  Monthly performance report
                 </li>
               </ul>
             </div>
@@ -944,19 +959,39 @@ function TransparentMonthlyPackagesSection() {
               <ul className="space-y-space-xs pt-space-sm font-body-sm text-body-sm text-on-surface-variant">
                 <li className="flex items-center gap-space-xs">
                   <span className="material-symbols-outlined text-base text-secondary">check</span>
-                  Everything in Digital Presence
+                  10 professional reels
                 </li>
                 <li className="flex items-center gap-space-xs">
                   <span className="material-symbols-outlined text-base text-secondary">check</span>
-                  {'Targeted Meta & Google Ads'}
+                  12 posts
                 </li>
                 <li className="flex items-center gap-space-xs">
                   <span className="material-symbols-outlined text-base text-secondary">check</span>
-                  {'QR Menu & Table Ordering'}
+                  20 stories
+                </li>
+                <li className="flex items-center gap-space-xs">
+                  <span className="material-symbols-outlined text-base text-secondary">check</span>4 scheduled
+                  professional shoots
                 </li>
                 <li className="flex items-center gap-space-xs">
                   <span className="material-symbols-outlined text-base text-secondary">check</span>
-                  Promotional graphic designs
+                  Complete social media management
+                </li>
+                <li className="flex items-center gap-space-xs">
+                  <span className="material-symbols-outlined text-base text-secondary">check</span>
+                  Event and promotional flyers
+                </li>
+                <li className="flex items-center gap-space-xs">
+                  <span className="material-symbols-outlined text-base text-secondary">check</span>
+                  Meta ads management
+                </li>
+                <li className="flex items-center gap-space-xs">
+                  <span className="material-symbols-outlined text-base text-secondary">check</span>
+                  Google Business Profile management
+                </li>
+                <li className="flex items-center gap-space-xs">
+                  <span className="material-symbols-outlined text-base text-secondary">check</span>
+                  Monthly growth strategy and reporting
                 </li>
               </ul>
             </div>
@@ -969,7 +1004,7 @@ function TransparentMonthlyPackagesSection() {
           </div>
           <div className="flex flex-col justify-between gap-space-lg rounded-xl bg-surface-container p-space-lg">
             <div className="space-y-space-md">
-              <div className="font-label-sm text-label-sm uppercase text-on-surface-variant">FULL SUITE</div>
+              <div className="font-label-sm text-label-sm uppercase text-on-surface-variant">FULL-STACK</div>
               <h3 className="font-headline-sm text-headline-sm text-on-surface">Complete Digital Partner</h3>
               <div className="flex items-baseline gap-1">
                 <span className="font-headline-md text-headline-md text-on-surface">₹34,999</span>
@@ -978,15 +1013,51 @@ function TransparentMonthlyPackagesSection() {
               <ul className="space-y-space-xs pt-space-sm font-body-sm text-body-sm text-on-surface-variant">
                 <li className="flex items-center gap-space-xs">
                   <span className="material-symbols-outlined text-base text-secondary">check</span>
-                  Everything in Restaurant Growth
+                  16 professional reels
                 </li>
                 <li className="flex items-center gap-space-xs">
                   <span className="material-symbols-outlined text-base text-secondary">check</span>
-                  Custom Restaurant Website
+                  16 posts
                 </li>
                 <li className="flex items-center gap-space-xs">
                   <span className="material-symbols-outlined text-base text-secondary">check</span>
-                  {'WhatsApp & IG Automation'}
+                  30 stories
+                </li>
+                <li className="flex items-center gap-space-xs">
+                  <span className="material-symbols-outlined text-base text-secondary">check</span>4 scheduled
+                  professional shoots
+                </li>
+                <li className="flex items-center gap-space-xs">
+                  <span className="material-symbols-outlined text-base text-secondary">check</span>
+                  Complete social media management
+                </li>
+                <li className="flex items-center gap-space-xs">
+                  <span className="material-symbols-outlined text-base text-secondary">check</span>
+                  Paid advertising management
+                </li>
+                <li className="flex items-center gap-space-xs">
+                  <span className="material-symbols-outlined text-base text-secondary">check</span>
+                  Event and promotional flyers
+                </li>
+                <li className="flex items-center gap-space-xs">
+                  <span className="material-symbols-outlined text-base text-secondary">check</span>
+                  WhatsApp and Instagram automation management
+                </li>
+                <li className="flex items-center gap-space-xs">
+                  <span className="material-symbols-outlined text-base text-secondary">check</span>
+                  QR menu maintenance
+                </li>
+                <li className="flex items-center gap-space-xs">
+                  <span className="material-symbols-outlined text-base text-secondary">check</span>
+                  Website maintenance
+                </li>
+                <li className="flex items-center gap-space-xs">
+                  <span className="material-symbols-outlined text-base text-secondary">check</span>
+                  Google Business Profile management
+                </li>
+                <li className="flex items-center gap-space-xs">
+                  <span className="material-symbols-outlined text-base text-secondary">check</span>
+                  Detailed performance reporting
                 </li>
               </ul>
             </div>

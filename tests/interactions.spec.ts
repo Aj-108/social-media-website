@@ -295,3 +295,19 @@ test('Automations Simulator from the Demos menu stays in the Demos section', asy
   ).not.toHaveAttribute('aria-current', 'page');
   await expect(page.locator('#automation-demo')).toBeInViewport();
 });
+
+test('a stale page file after a deploy recovers by reloading once', async ({ page }) => {
+  let failed = false;
+  await page.route(/ServicesOverview-.*\.js/, (route) => {
+    if (failed) return route.continue();
+    failed = true;
+    return route.abort();
+  });
+  await page.goto('/');
+  await page.locator('header').getByRole('link', { name: 'Services', exact: true }).click();
+  await expect.poll(() => failed).toBe(true); // the first request for the page file was blocked
+  await expect(page).toHaveURL(/\/services$/);
+  await expect(page.locator('main').getByRole('article').first()).toBeVisible(); // loaded after the reload
+  await expect(page.getByText('Something went wrong.')).toHaveCount(0);
+  errors.length = 0; // the one blocked request is expected to log a console error
+});

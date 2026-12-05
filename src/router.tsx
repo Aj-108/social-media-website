@@ -1,6 +1,7 @@
 import { lazy, type ComponentType } from 'react';
 import { createBrowserRouter } from 'react-router-dom';
 import RootLayout from './layouts/RootLayout';
+import RouteError from './components/ui/RouteError';
 import Placeholder from './pages/Placeholder';
 
 const page = (load: () => Promise<{ default: ComponentType }>) => {
@@ -11,6 +12,7 @@ const page = (load: () => Promise<{ default: ComponentType }>) => {
 export const router = createBrowserRouter([
   {
     element: <RootLayout />,
+    errorElement: <RouteError />,
     children: [
       { path: '/', element: page(() => import('./pages/Home')) },
       { path: '/about', element: page(() => import('./pages/About')) },

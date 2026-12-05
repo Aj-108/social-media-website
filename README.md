@@ -50,7 +50,6 @@ but sends nothing.**
 
 - [ ] Set `VITE_FORM_ENDPOINT`
 - [ ] Replace `public/images/avatar.svg` (the original header image needed a Google sign-in)
-- [ ] Write the Order Management demo (placeholders now)
 - [ ] Check you have the rights to use the exported images
 
 ## Deploy

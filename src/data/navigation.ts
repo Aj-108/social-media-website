@@ -57,12 +57,6 @@ export const demos = [
     to: '/demos/qr-ordering',
   },
   {
-    title: 'Order Management Dashboard',
-    footerTitle: 'Order Management Kanban',
-    blurb: 'Live kitchen Kanban & table ops',
-    to: '/demos/order-management',
-  },
-  {
     title: 'Automations Simulator',
     footerTitle: 'WhatsApp & Instagram Bot',
     blurb: 'WhatsApp & Instagram booking flows',

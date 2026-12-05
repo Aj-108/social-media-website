@@ -37,7 +37,7 @@ test('every internal link resolves, no placeholder hrefs or remote images', asyn
       .evaluateAll((a) => a.map((x) => x.getAttribute('href')!));
     queue.push(...links.map((l) => l.split('#')[0]));
   }
-  expect(seen.size).toBe(17);
+  expect(seen.size).toBe(16);
 });
 
 test('desktop services menu opens on hover and navigates', async ({ page }) => {

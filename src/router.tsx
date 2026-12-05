@@ -7,9 +7,6 @@ const page = (load: () => Promise<{ default: ComponentType }>) => {
   const Page = lazy(load);
   return <Page />;
 };
-const soon = (title: string) => (
-  <Placeholder title={title} heading="Coming soon." message={`Our ${title} page is being prepared.`} />
-);
 
 export const router = createBrowserRouter([
   {
@@ -43,7 +40,6 @@ export const router = createBrowserRouter([
         element: page(() => import('./pages/demos/RestaurantWebsiteDemo')),
       },
       { path: '/demos/qr-ordering', element: page(() => import('./pages/demos/qr-ordering')) },
-      { path: '/demos/order-management', element: soon('Order Management Demo') },
       {
         path: '*',
         element: (

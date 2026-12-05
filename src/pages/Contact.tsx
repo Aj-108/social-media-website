@@ -32,7 +32,7 @@ export default function Contact() {
                   <div className="font-label-lg text-label-lg text-on-surface">Direct Channels</div>
                   <a
                     className="group flex items-center justify-between rounded-lg bg-surface-container-high p-space-sm transition-colors hover:bg-surface-bright"
-                    href="mailto:hello@growwithus.example"
+                    href="mailto:you@growwithus.org.in"
                   >
                     <div className="flex min-w-0 items-center gap-space-sm">
                       <span className="material-symbols-outlined text-secondary">mail</span>
@@ -41,7 +41,7 @@ export default function Contact() {
                           Business Email
                         </div>
                         <div className="truncate font-body-md text-body-md text-on-surface">
-                          hello@growwithus.example
+                          you@growwithus.org.in
                         </div>
                       </div>
                     </div>
@@ -51,14 +51,14 @@ export default function Contact() {
                   </a>
                   <a
                     className="group flex items-center justify-between rounded-lg bg-surface-container-high p-space-sm transition-colors hover:bg-surface-bright"
-                    href="tel:+910000000000"
+                    href="tel:+918700397929"
                   >
                     <div className="flex min-w-0 items-center gap-space-sm">
                       <span className="material-symbols-outlined text-secondary">call</span>
                       <div className="min-w-0">
                         <div className="font-label-sm text-label-sm text-on-surface-variant">Phone</div>
                         <div className="truncate font-body-md text-body-md text-on-surface">
-                          +91 00000 00000
+                          +91 87003 97929
                         </div>
                       </div>
                     </div>
@@ -68,14 +68,14 @@ export default function Contact() {
                   </a>
                   <a
                     className="group flex items-center justify-between rounded-lg bg-surface-container-high p-space-sm transition-colors hover:bg-surface-bright"
-                    href={'https://wa.me/910000000000'}
+                    href={'https://wa.me/918700397929'}
                   >
                     <div className="flex min-w-0 items-center gap-space-sm">
                       <span className="material-symbols-outlined text-secondary">chat</span>
                       <div className="min-w-0">
                         <div className="font-label-sm text-label-sm text-on-surface-variant">WhatsApp</div>
                         <div className="truncate font-body-md text-body-md text-on-surface">
-                          +91 00000 00000 (Chat Now)
+                          +91 87003 97929 (Chat Now)
                         </div>
                       </div>
                     </div>

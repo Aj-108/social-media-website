@@ -49,9 +49,6 @@ but sends nothing.**
 ## Before launch
 
 - [ ] Set `VITE_FORM_ENDPOINT`
-- [ ] Replace placeholder contact details: `hello@growwithus.example`, `+91 00000 00000` and the
-      WhatsApp link (`src/pages/Contact.tsx`), plus the footer's email and phone (`src/data/navigation.ts`).
-      Search the project for `growwithus` and `+91` to catch repeats.
 - [ ] Replace `[Founder Name]` and the founder text in `src/pages/About.tsx`
 - [ ] Replace `public/images/avatar.svg` (the original header image needed a Google sign-in)
 - [ ] Write Privacy Policy, Terms and the Order Management demo (placeholders now)

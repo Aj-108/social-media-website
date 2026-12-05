@@ -82,8 +82,8 @@ export const contact = {
   area: 'Chandigarh & Mohali',
   instagramHandle: '@growwithus.ltd',
   instagramUrl: 'https://instagram.com/growwithus.ltd',
-  email: 'hello@growwithus.ltd',
-  phone: '+91 98765 43210',
+  email: 'you@growwithus.org.in',
+  phone: '+91 87003 97929',
 };
 
 export const isSection = (pathname: string, to: string) =>

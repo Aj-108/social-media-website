@@ -10,7 +10,7 @@ export default function Footer() {
     ...(demoVariant ? [{ label: 'Interactive Demos', to: '/demos' }] : []),
     { label: 'Contact', to: '/contact' },
   ];
-  const demoLinks = demos.map((d) => ({ label: d.footerTitle, to: d.to }));
+  const demoLinks = demos.filter((d) => d.to !== '/demos').map((d) => ({ label: d.footerTitle, to: d.to }));
 
   return (
     <footer className="relative w-full overflow-hidden bg-surface-container-low pb-space-lg pt-space-xl">

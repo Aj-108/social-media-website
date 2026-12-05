@@ -708,14 +708,16 @@ function DontJustImagineItExperienceSection() {
           <div className="group flex flex-col justify-between gap-space-lg rounded-xl bg-surface-container p-space-lg transition-colors hover:bg-surface-container-high">
             <div className="space-y-space-md">
               <div className="relative flex h-48 items-center justify-center overflow-hidden rounded-xl bg-surface-container-lowest p-space-md">
-                <div className="w-full max-w-[220px] space-y-space-xs transition-transform group-hover:-translate-y-1">
-                  <div className="rounded-lg bg-surface-container-high p-space-xs font-body-sm text-body-sm text-on-surface-variant">
-                    Hi! Table for 4 tonight at 8 PM?
-                  </div>
-                  <div className="ml-4 rounded-lg bg-secondary/20 p-space-xs font-body-sm text-body-sm text-secondary">
-                    Confirmed! See you at 8:00 PM.
-                  </div>
-                </div>
+                <img
+                  className="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                  src="/images/home-7.jpg"
+                  alt="WhatsApp booking confirmation message on a phone"
+                  loading="lazy"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-surface-container-lowest/80 via-transparent to-transparent" />
+                <span className="absolute bottom-space-xs left-space-xs rounded-full bg-secondary px-space-sm py-1 font-label-sm text-label-sm text-on-secondary">
+                  Booking Confirmed
+                </span>
               </div>
               <h3 className="font-headline-sm text-headline-sm text-on-surface">
                 Experience Business Automation

@@ -370,19 +370,26 @@ function FounderNameSection() {
                 06 / Leadership
               </div>
               <div>
-                <h2 className="font-headline-md text-headline-md text-on-surface">[Founder Name]</h2>
+                <h2 className="font-headline-md text-headline-md text-on-surface">Siddhant Singh</h2>
                 <div className="mt-space-xs font-label-lg text-label-lg text-secondary">
                   Founder, Grow With US.
                 </div>
               </div>
-              <p className="font-body-lg text-body-lg text-on-surface-variant">
-                {
-                  '[Editable Biography: Share your personal story, your passion for hospitality and digital craftsmanship, and what inspired you to launch Grow With US. to help restaurants and cafés in Chandigarh & Mohali thrive.]'
-                }
-              </p>
-              <div className="flex items-center gap-space-sm pt-space-xs font-label-sm text-label-sm text-on-surface-variant">
-                <span className="material-symbols-outlined text-base text-secondary">edit_note</span>
-                <span>Profile details can be customized anytime</span>
+              <div className="space-y-space-sm font-body-lg text-body-lg text-on-surface-variant">
+                <p>
+                  Siddhant started Grow With US. after seeing how many good restaurants and cafés in
+                  Chandigarh & Mohali stayed invisible online. The food was great, but the photos, posts and
+                  ads rarely matched it.
+                </p>
+                <p>
+                  The agency is built around one idea: creative content, smart marketing and practical
+                  technology should work together. Today that means food shoots and reels, paid campaigns, QR
+                  table ordering, WhatsApp and Instagram automation, and websites, all under one roof.
+                </p>
+                <p>
+                  The goal is simple: help every restaurant we work with turn great hospitality into steady
+                  growth.
+                </p>
               </div>
             </div>
           </div>

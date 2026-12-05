@@ -257,3 +257,23 @@ test('QR table ordering demo flow', async ({ page }) => {
   await expect(page.locator('#screen-welcome')).toBeVisible();
   await expect(page.locator('#navCartBadge')).toBeHidden();
 });
+
+test('each Explore Service button opens its own service page', async ({ page }) => {
+  const expected = [
+    ['Professional Content Creation', '/services/content-creation'],
+    ['Social Media Management', '/services/social-media-management'],
+    ['Graphic Designing & Promotions', '/services/graphic-design'],
+    ['Paid Advertising', '/services/paid-advertising'],
+    ['QR Menu & Table Ordering', '/services/qr-ordering'],
+    ['WhatsApp & Instagram Automation', '/services/automation'],
+    ['Restaurant Website Development', '/services/website-development'],
+    ['Google Business Profile Management', '/services/google-business-profile'],
+  ];
+  await page.goto('/services');
+  for (const [title, path] of expected) {
+    const card = page
+      .locator('article')
+      .filter({ has: page.getByRole('heading', { name: title, level: 3 }) });
+    await expect(card.getByRole('link', { name: /Explore Service/ })).toHaveAttribute('href', path);
+  }
+});

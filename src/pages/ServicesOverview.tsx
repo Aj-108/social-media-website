@@ -134,7 +134,7 @@ export default function ServicesOverview() {
                     </ul>
                   </div>
                   <Link
-                    to="/contact"
+                    to="/services/content-creation"
                     className="inline-flex w-full items-center justify-between rounded-full bg-surface-container-highest px-space-md py-space-sm font-label-lg text-label-lg text-on-surface transition-colors hover:bg-secondary hover:text-on-secondary"
                   >
                     <span>Explore Service</span>
@@ -188,7 +188,7 @@ export default function ServicesOverview() {
                     </ul>
                   </div>
                   <Link
-                    to="/contact"
+                    to="/services/social-media-management"
                     className="inline-flex w-full items-center justify-between rounded-full bg-surface-container-highest px-space-md py-space-sm font-label-lg text-label-lg text-on-surface transition-colors hover:bg-secondary hover:text-on-secondary"
                   >
                     <span>Explore Service</span>
@@ -242,7 +242,7 @@ export default function ServicesOverview() {
                     </ul>
                   </div>
                   <Link
-                    to="/contact"
+                    to="/services/graphic-design"
                     className="inline-flex w-full items-center justify-between rounded-full bg-surface-container-highest px-space-md py-space-sm font-label-lg text-label-lg text-on-surface transition-colors hover:bg-secondary hover:text-on-secondary"
                   >
                     <span>Explore Service</span>
@@ -295,7 +295,7 @@ export default function ServicesOverview() {
                     </ul>
                   </div>
                   <Link
-                    to="/contact"
+                    to="/services/paid-advertising"
                     className="inline-flex w-full items-center justify-between rounded-full bg-surface-container-highest px-space-md py-space-sm font-label-lg text-label-lg text-on-surface transition-colors hover:bg-secondary hover:text-on-secondary"
                   >
                     <span>Explore Service</span>
@@ -349,7 +349,7 @@ export default function ServicesOverview() {
                     </ul>
                   </div>
                   <Link
-                    to="/demos"
+                    to="/services/qr-ordering"
                     className="inline-flex w-full items-center justify-between rounded-full bg-surface-container-highest px-space-md py-space-sm font-label-lg text-label-lg text-on-surface transition-colors hover:bg-secondary hover:text-on-secondary"
                   >
                     <span>Explore Service</span>
@@ -403,7 +403,7 @@ export default function ServicesOverview() {
                     </ul>
                   </div>
                   <Link
-                    to="/contact"
+                    to="/services/automation"
                     className="inline-flex w-full items-center justify-between rounded-full bg-surface-container-highest px-space-md py-space-sm font-label-lg text-label-lg text-on-surface transition-colors hover:bg-secondary hover:text-on-secondary"
                   >
                     <span>Explore Service</span>
@@ -457,7 +457,7 @@ export default function ServicesOverview() {
                     </ul>
                   </div>
                   <Link
-                    to="/demos"
+                    to="/services/website-development"
                     className="inline-flex w-full items-center justify-between rounded-full bg-surface-container-highest px-space-md py-space-sm font-label-lg text-label-lg text-on-surface transition-colors hover:bg-secondary hover:text-on-secondary"
                   >
                     <span>Explore Service</span>
@@ -512,7 +512,7 @@ export default function ServicesOverview() {
                     </ul>
                   </div>
                   <Link
-                    to="/contact"
+                    to="/services/google-business-profile"
                     className="inline-flex w-full items-center justify-between rounded-full bg-surface-container-highest px-space-md py-space-sm font-label-lg text-label-lg text-on-surface transition-colors hover:bg-secondary hover:text-on-secondary"
                   >
                     <span>Explore Service</span>

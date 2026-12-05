@@ -1,5 +1,5 @@
 import { Link, useLocation } from 'react-router-dom';
-import { contact, demos, isSection, mainLinks, services } from '../../data/navigation';
+import { contact, demos, isSection, mainLinks } from '../../data/navigation';
 
 const heading = 'font-label-lg text-label-lg text-on-surface mb-space-md';
 
@@ -10,14 +10,14 @@ export default function Footer() {
     ...(demoVariant ? [{ label: 'Interactive Demos', to: '/demos' }] : []),
     { label: 'Contact', to: '/contact' },
   ];
-  const column = demoVariant
-    ? demos.map((d) => ({ label: d.footerTitle, to: d.to }))
-    : services.map((s) => ({ label: s.title, to: s.to }));
+  const demoLinks = demos.map((d) => ({ label: d.footerTitle, to: d.to }));
 
   return (
     <footer className="relative w-full overflow-hidden bg-surface-container-low pb-space-lg pt-space-xl">
       <div className="relative z-10 mx-auto max-w-7xl px-margin">
-        <div className="grid grid-cols-1 gap-space-lg pb-space-xl md:grid-cols-2 lg:grid-cols-4">
+        <div
+          className={`grid grid-cols-1 gap-space-lg pb-space-xl md:grid-cols-2 ${demoVariant ? 'lg:grid-cols-4' : 'lg:grid-cols-3'}`}
+        >
           <div className="space-y-space-sm">
             <div className="font-title-lg text-title-lg text-on-surface">
               Grow With <span className="text-secondary">US.</span>
@@ -42,18 +42,20 @@ export default function Footer() {
               ))}
             </ul>
           </div>
-          <div>
-            <h3 className={heading}>{demoVariant ? 'Interactive Demos' : 'Services'}</h3>
-            <ul className="space-y-space-xs font-body-sm text-body-sm text-on-surface-variant">
-              {column.map((l) => (
-                <li key={l.label}>
-                  <Link className="transition-colors hover:text-on-surface" to={l.to}>
-                    {l.label}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </div>
+          {demoVariant && (
+            <div>
+              <h3 className={heading}>Interactive Demos</h3>
+              <ul className="space-y-space-xs font-body-sm text-body-sm text-on-surface-variant">
+                {demoLinks.map((l) => (
+                  <li key={l.label}>
+                    <Link className="transition-colors hover:text-on-surface" to={l.to}>
+                      {l.label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
           <div>
             <h3 className={heading}>Get in Touch</h3>
             <ul className="space-y-space-xs font-body-sm text-body-sm text-on-surface-variant">

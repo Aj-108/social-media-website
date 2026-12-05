@@ -680,19 +680,16 @@ function DontJustImagineItExperienceSection() {
           <div className="group flex flex-col justify-between gap-space-lg rounded-xl bg-surface-container p-space-lg transition-colors hover:bg-surface-container-high">
             <div className="space-y-space-md">
               <div className="relative flex h-48 items-center justify-center overflow-hidden rounded-xl bg-surface-container-lowest p-space-md">
-                <div className="flex h-44 w-32 flex-col justify-between rounded-xl bg-surface-container-high p-space-xs shadow-xl transition-transform group-hover:-translate-y-1">
-                  <div className="flex items-center justify-between">
-                    <span className="h-2 w-2 rounded-full bg-secondary" />
-                    <span className="font-label-sm text-label-sm text-on-surface-variant">TABLE 04</span>
-                  </div>
-                  <div className="space-y-1">
-                    <div className="h-2 w-3/4 rounded bg-surface-container-highest" />
-                    <div className="h-2 w-1/2 rounded bg-surface-container-highest" />
-                  </div>
-                  <div className="w-full rounded bg-secondary py-1 text-center font-label-sm text-label-sm text-on-secondary">
-                    Order Now
-                  </div>
-                </div>
+                <img
+                  className="absolute inset-0 h-full w-full object-cover object-[50%_88%] transition-transform duration-500 group-hover:scale-105"
+                  src="/images/qr-table-ordering-customer-demo-1.jpg"
+                  alt="Phone showing a QR code to scan and order at a cafe table"
+                  loading="lazy"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-surface-container-lowest/80 via-transparent to-transparent" />
+                <span className="absolute bottom-space-xs right-space-xs rounded-full bg-secondary px-space-sm py-1 font-label-sm text-label-sm text-on-secondary">
+                  Order Now
+                </span>
               </div>
               <h3 className="font-headline-sm text-headline-sm text-on-surface">Try QR Table Ordering</h3>
               <p className="font-body-sm text-body-sm text-on-surface-variant">
@@ -740,19 +737,16 @@ function DontJustImagineItExperienceSection() {
           <div className="group flex flex-col justify-between gap-space-lg rounded-xl bg-surface-container p-space-lg transition-colors hover:bg-surface-container-high">
             <div className="space-y-space-md">
               <div className="relative flex h-48 items-center justify-center overflow-hidden rounded-xl bg-surface-container-lowest p-space-md">
-                <div className="flex h-36 w-56 flex-col justify-between rounded-lg bg-surface-container-high p-space-sm shadow-xl transition-transform group-hover:-translate-y-1">
-                  <div className="flex items-center gap-1">
-                    <span className="h-2 w-2 rounded-full bg-error" />
-                    <span className="h-2 w-2 rounded-full bg-secondary" />
-                  </div>
-                  <div className="space-y-1">
-                    <div className="h-3 w-2/3 rounded bg-on-surface/20" />
-                    <div className="h-2 w-full rounded bg-surface-container-highest" />
-                  </div>
-                  <div className="w-24 rounded-full bg-secondary py-1 text-center font-label-sm text-label-sm text-on-secondary">
-                    Book Table
-                  </div>
-                </div>
+                <img
+                  className="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                  src="/images/restaurant-website-demo-1.jpg"
+                  alt="Restaurant website home page on screen"
+                  loading="lazy"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-surface-container-lowest/80 via-transparent to-transparent" />
+                <span className="absolute bottom-space-xs left-space-xs rounded-full bg-secondary px-space-sm py-1 font-label-sm text-label-sm text-on-secondary">
+                  Book Table
+                </span>
               </div>
               <h3 className="font-headline-sm text-headline-sm text-on-surface">
                 Explore a Restaurant Website

@@ -74,7 +74,6 @@ export const mainLinks = [
   { label: 'Home', to: '/' },
   { label: 'About', to: '/about' },
   { label: 'Services', to: '/services' },
-  { label: 'Our Work', to: '/our-work' },
   { label: 'Pricing', to: '/pricing' },
   { label: 'Demos', to: '/demos' },
 ];

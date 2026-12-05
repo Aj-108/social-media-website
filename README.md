@@ -54,7 +54,7 @@ but sends nothing.**
       Search the project for `growwithus` and `+91` to catch repeats.
 - [ ] Replace `[Founder Name]` and the founder text in `src/pages/About.tsx`
 - [ ] Replace `public/images/avatar.svg` (the original header image needed a Google sign-in)
-- [ ] Write Our Work, Privacy Policy, Terms and the Order Management demo (placeholders now)
+- [ ] Write Privacy Policy, Terms and the Order Management demo (placeholders now)
 - [ ] Check you have the rights to use the exported images
 
 ## Deploy

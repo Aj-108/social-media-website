@@ -188,7 +188,6 @@ export default function Home() {
             </div>
           </div>
         </section>
-        <CreativityYouCanSeeSection />
         <DontJustImagineItExperienceSection />
         <BuiltForRestaurantsDesignedForSection />
         <AClear4StageProcessSection />
@@ -239,12 +238,6 @@ function YouServeGreatFoodWeSection() {
             >
               <span>Grow Your Restaurant</span>
               <span className="material-symbols-outlined text-lg">arrow_forward</span>
-            </Link>
-            <Link
-              to="/our-work"
-              className="inline-flex items-center gap-space-xs rounded-full bg-surface-container-high/80 px-space-lg py-space-sm font-label-lg text-label-lg text-on-surface backdrop-blur-md transition-all duration-300 hover:bg-surface-container-highest hover:text-secondary"
-            >
-              <span>Explore Our Work</span>
             </Link>
           </div>
         </div>
@@ -668,123 +661,13 @@ function EverythingYourRestaurantNeedsUnderSection() {
   );
 }
 
-function CreativityYouCanSeeSection() {
-  return (
-    <section className="w-full bg-surface-container-low py-20">
-      <div className="mx-auto max-w-7xl px-margin">
-        <div className="mb-space-xl flex flex-col justify-between gap-space-md md:flex-row md:items-end">
-          <div className="space-y-space-xs">
-            <div className="font-label-sm text-label-sm uppercase tracking-widest text-secondary">
-              04 / FEATURED PORTFOLIO
-            </div>
-            <h2 className="font-headline-lg text-headline-lg text-on-surface">Creativity You Can See.</h2>
-          </div>
-          <Link
-            to="/our-work"
-            className="inline-flex items-center gap-space-xs rounded-full bg-secondary px-space-lg py-space-sm font-label-lg text-label-lg text-on-secondary transition-all hover:bg-primary-container hover:text-on-primary-container"
-          >
-            <span>Explore Our Portfolio</span>
-            <span className="material-symbols-outlined text-lg">arrow_forward</span>
-          </Link>
-        </div>
-        <div className="grid grid-cols-1 gap-space-md md:grid-cols-12">
-          <div className="group relative flex min-h-[340px] items-end overflow-hidden rounded-xl bg-surface-container md:col-span-7">
-            <img
-              className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
-              src="/images/home-10.jpg"
-              loading="lazy"
-            />
-            <div className="absolute inset-0 bg-gradient-to-t from-surface via-surface/50 to-transparent" />
-            <div className="relative z-10 flex w-full items-end justify-between gap-space-md p-space-lg">
-              <div className="space-y-space-xs">
-                <span className="inline-block rounded-full bg-surface-container-high/90 px-space-sm py-space-xs font-label-sm text-label-sm text-secondary">
-                  Concept Project
-                </span>
-                <h3 className="font-headline-sm text-headline-sm text-on-surface">
-                  {'Cinematic Food Content & Reels'}
-                </h3>
-                <p className="font-body-sm text-body-sm text-on-surface-variant">
-                  High-contrast culinary storytelling designed to stop the scroll.
-                </p>
-              </div>
-            </div>
-          </div>
-          <div className="group relative flex min-h-[340px] items-end overflow-hidden rounded-xl bg-surface-container md:col-span-5">
-            <img
-              className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
-              src="/images/home-11.jpg"
-              loading="lazy"
-            />
-            <div className="absolute inset-0 bg-gradient-to-t from-surface via-surface/50 to-transparent" />
-            <div className="relative z-10 w-full space-y-space-xs p-space-lg">
-              <span className="inline-block rounded-full bg-surface-container-high/90 px-space-sm py-space-xs font-label-sm text-label-sm text-secondary">
-                Concept Project
-              </span>
-              <h3 className="font-headline-sm text-headline-sm text-on-surface">
-                {'Restaurant Branding & Identity'}
-              </h3>
-              <p className="font-body-sm text-body-sm text-on-surface-variant">
-                Cohesive visual systems from signage to takeaway packaging.
-              </p>
-            </div>
-          </div>
-          <div className="group relative flex min-h-[280px] items-end overflow-hidden rounded-xl bg-surface-container md:col-span-4">
-            <img
-              className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
-              src="/images/home-12.jpg"
-              loading="lazy"
-            />
-            <div className="absolute inset-0 bg-gradient-to-t from-surface via-surface/60 to-transparent" />
-            <div className="relative z-10 w-full space-y-space-xs p-space-md">
-              <span className="inline-block rounded-full bg-surface-container-high/90 px-space-sm py-space-xs font-label-sm text-label-sm text-secondary">
-                Concept Project
-              </span>
-              <h3 className="font-title-lg text-title-lg text-on-surface">
-                {'Social Designs & Event Flyers'}
-              </h3>
-            </div>
-          </div>
-          <div className="group relative flex min-h-[280px] items-end overflow-hidden rounded-xl bg-surface-container md:col-span-4">
-            <img
-              className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
-              src="/images/home-13.jpg"
-              loading="lazy"
-            />
-            <div className="absolute inset-0 bg-gradient-to-t from-surface via-surface/60 to-transparent" />
-            <div className="relative z-10 w-full space-y-space-xs p-space-md">
-              <span className="inline-block rounded-full bg-surface-container-high/90 px-space-sm py-space-xs font-label-sm text-label-sm text-secondary">
-                Demo Project
-              </span>
-              <h3 className="font-title-lg text-title-lg text-on-surface">Website Concepts</h3>
-            </div>
-          </div>
-          <div className="group relative flex min-h-[280px] items-end overflow-hidden rounded-xl bg-surface-container md:col-span-4">
-            <img
-              className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
-              src="/images/home-14.jpg"
-              loading="lazy"
-            />
-            <div className="absolute inset-0 bg-gradient-to-t from-surface via-surface/60 to-transparent" />
-            <div className="relative z-10 w-full space-y-space-xs p-space-md">
-              <span className="inline-block rounded-full bg-surface-container-high/90 px-space-sm py-space-xs font-label-sm text-label-sm text-secondary">
-                Demo Project
-              </span>
-              <h3 className="font-title-lg text-title-lg text-on-surface">QR Ordering Systems</h3>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-  );
-}
-
 function DontJustImagineItExperienceSection() {
   return (
     <section className="w-full bg-surface py-24">
       <div className="mx-auto max-w-7xl px-margin">
         <div className="mx-auto mb-space-xl max-w-3xl space-y-space-xs text-center">
           <div className="font-label-sm text-label-sm uppercase tracking-widest text-secondary">
-            05 / INTERACTIVE TECHNOLOGY
+            04 / INTERACTIVE TECHNOLOGY
           </div>
           <h2 className="font-headline-lg text-headline-lg text-on-surface">
             Don’t Just Imagine It. Experience It.
@@ -899,7 +782,7 @@ function BuiltForRestaurantsDesignedForSection() {
       <div className="mx-auto max-w-7xl px-margin">
         <div className="mb-space-xl max-w-2xl space-y-space-xs">
           <div className="font-label-sm text-label-sm uppercase tracking-widest text-secondary">
-            06 / WHY CHOOSE US
+            05 / WHY CHOOSE US
           </div>
           <h2 className="font-headline-lg text-headline-lg text-on-surface">
             Built for Restaurants. Designed for Growth.
@@ -961,7 +844,7 @@ function AClear4StageProcessSection() {
         <div className="mb-space-xl flex flex-col justify-between gap-space-md md:flex-row md:items-end">
           <div className="space-y-space-xs">
             <div className="font-label-sm text-label-sm uppercase tracking-widest text-secondary">
-              07 / HOW WE WORK
+              06 / HOW WE WORK
             </div>
             <h2 className="font-headline-lg text-headline-lg text-on-surface">A Clear 4-Stage Process.</h2>
           </div>
@@ -1007,7 +890,7 @@ function TransparentMonthlyPackagesSection() {
       <div className="mx-auto max-w-7xl px-margin">
         <div className="mx-auto mb-space-xl max-w-2xl space-y-space-xs text-center">
           <div className="font-label-sm text-label-sm uppercase tracking-widest text-secondary">
-            08 / PRICING PREVIEW
+            07 / PRICING PREVIEW
           </div>
           <h2 className="font-headline-lg text-headline-lg text-on-surface">Transparent Monthly Packages.</h2>
           <p className="font-body-md text-body-md text-on-surface-variant">

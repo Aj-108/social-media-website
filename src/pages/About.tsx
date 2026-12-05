@@ -50,12 +50,6 @@ function WeBelieveGreatBusinessesDeserveSection() {
                 <span>Start a Conversation</span>
                 <span className="material-symbols-outlined text-lg">arrow_forward</span>
               </Link>
-              <Link
-                to="/our-work"
-                className="inline-flex items-center gap-space-xs rounded-full bg-surface-container-high px-space-lg py-space-sm font-label-lg text-label-lg text-on-surface transition-all hover:bg-surface-container-highest"
-              >
-                <span>Explore Our Work</span>
-              </Link>
             </div>
           </div>
           <div className="relative mt-space-lg lg:col-span-5 lg:mt-0">

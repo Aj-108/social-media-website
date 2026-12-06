@@ -1,8 +1,12 @@
 import { useRef, useState, type FormEvent } from 'react';
 
 const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-/** Set VITE_FORM_ENDPOINT (Formspree, Web3Forms, own API…) to deliver submissions. */
-const ENDPOINT = import.meta.env.VITE_FORM_ENDPOINT as string | undefined;
+const WEB3FORMS_URL = 'https://api.web3forms.com/submit';
+/** Web3Forms access key (public by design, it only lets people send to your inbox). Preferred. */
+const WEB3FORMS_KEY = import.meta.env.VITE_WEB3FORMS_ACCESS_KEY as string | undefined;
+/** Optional fallback: any other service that accepts a JSON POST (Formspree, your own API…). */
+const OTHER_ENDPOINT = import.meta.env.VITE_FORM_ENDPOINT as string | undefined;
+const ENDPOINT = WEB3FORMS_KEY ? WEB3FORMS_URL : OTHER_ENDPOINT;
 
 export function useContactForm() {
   const formRef = useRef<HTMLFormElement>(null);
@@ -38,12 +42,24 @@ export function useContactForm() {
     if (ENDPOINT) {
       setSending(true);
       try {
+        const fields: Record<string, string> = { ...values, services: services.join(', ') };
+        const body = WEB3FORMS_KEY
+          ? {
+              ...fields,
+              access_key: WEB3FORMS_KEY,
+              subject: `New inquiry from ${fields.fullName.trim()} (${fields.businessName.trim()})`,
+              from_name: 'Grow With US. website',
+              name: fields.fullName,
+              botcheck: '', // spam trap: Web3Forms drops submissions where this is filled
+            }
+          : fields;
         const res = await fetch(ENDPOINT, {
           method: 'POST',
           headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-          body: JSON.stringify({ ...values, services: services.join(', ') }),
+          body: JSON.stringify(body),
         });
-        if (!res.ok) throw new Error(String(res.status));
+        const result = WEB3FORMS_KEY ? await res.json() : { success: true };
+        if (!res.ok || !result.success) throw new Error(String(res.status));
       } catch {
         setFailure('Sorry, your inquiry could not be sent. Please try again.');
         return;

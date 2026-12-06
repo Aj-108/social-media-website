@@ -42,13 +42,15 @@ failing once you intentionally change the design; delete or narrow it at that po
 
 ## Contact form
 
-Copy `.env.example` to `.env` and set `VITE_FORM_ENDPOINT` to a URL that accepts a JSON `POST`
-(Formspree, Web3Forms, your own API). **While it is empty, the form shows the confirmation screen
-but sends nothing.**
+Submissions are delivered by [Web3Forms](https://web3forms.com). Get a free access key (it is emailed
+to you), copy `.env.example` to `.env` and set `VITE_WEB3FORMS_ACCESS_KEY`. On Cloudflare add it under
+**Settings → Build → Variables and secrets**, then redeploy (values are read at build time).
+`VITE_FORM_ENDPOINT` is an optional fallback for any other service that accepts a JSON `POST`.
+**With neither set, the form shows the confirmation screen but sends nothing.**
 
 ## Before launch
 
-- [ ] Set `VITE_FORM_ENDPOINT`
+- [ ] Set `VITE_WEB3FORMS_ACCESS_KEY`
 - [ ] Replace `public/images/avatar.svg` (the original header image needed a Google sign-in)
 - [ ] Check you have the rights to use the exported images
 
